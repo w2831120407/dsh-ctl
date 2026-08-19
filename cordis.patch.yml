@@ -1,0 +1,6 @@
+# dsh-ctl bundle patch: inserts its plugin row into the dsh web plugin roster.
+# Host half (lib/index.js) serves the /api/dsh-ctl/* JSON routes; the browser
+# half (lib/client.js) adds the "系统控制" and "小鱼干补给" settings sections.
+- insert:
+    - id: dsh-ctl
+      name: 'dsh-ctl'
